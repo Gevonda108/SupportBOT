@@ -1,0 +1,15 @@
+﻿# Ignore environment secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database and local storage
+data/support.db
+
+# Editor and OS files
+.vscode/
+.DS_Store

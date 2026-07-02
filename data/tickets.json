@@ -1,0 +1,13 @@
+{
+  "ticket-1": {
+    "ticket_number": "ticket-1",
+    "creator_id": 1008998584244514856,
+    "channel_id": 1519892828216361030,
+    "title": "s",
+    "description": "s",
+    "severity": "critical",
+    "status": "deleted",
+    "claimed_by": null,
+    "created_at": "2026-06-26T09:31:30.061067"
+  }
+}

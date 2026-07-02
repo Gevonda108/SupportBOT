@@ -1,0 +1,28 @@
+{
+  "Getting Started": [
+    {
+      "question": "How do I create a ticket?",
+      "answer": "Just use /support and tell us what's wrong. We'll make a channel for you."
+    },
+    {
+      "question": "How long does it take to get help?",
+      "answer": "We usually respond within a day or so."
+    }
+  ],
+  "Issues": [
+    {
+      "question": "Something isn't working, what do I do?",
+      "answer": "Create a ticket with /support and tell us what happened. If you can, tell us the steps to make it happen again."
+    },
+    {
+      "question": "How do I close my ticket?",
+      "answer": "Use /close in your ticket channel when you're done."
+    }
+  ],
+  "Account": [
+    {
+      "question": "I forgot my password",
+      "answer": "Use the reset link on the login page. Check your email."
+    }
+  ]
+}
